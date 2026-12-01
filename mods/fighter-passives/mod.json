@@ -2,7 +2,7 @@
   "id": "fighter-passives",
   "name": "Fighter Class Passives",
   "description": "Give each fighter class a skill decal that is always on, without taking a decal slot, and optionally the full pause-map reveal. Adds its own passive hook to BrgGame.upk; the map reveals also need lid-classpassives.dll - see the readme.",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "author": "KSFA",
   "category": "Game content",
   "tags": [
@@ -11,7 +11,7 @@
     "passives",
     "map"
   ],
-  "game_version": ["5.0.6.0.0 - 1.93"],
+  "game_version": ["5.0.7.0.0 - 1.94"],
   "apply": "diff",
   "requires": [],
   "conflicts_with": [],
